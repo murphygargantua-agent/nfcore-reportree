@@ -4,10 +4,10 @@ nextflow {}
 // This pipeline uses the nf-core reportree module for pathogen genetic cluster analysis
 // via ReporTree. See modules/nf-core/reportree/README.md for usage details.
 
-include { REPORREE } from 'modules/nf-core/reportree'
+include { REPORTREE } from 'modules/nf-core/reportree'
 
 process {
-    container = "docker.io/murphygargantua-agent/reportree:2.6.1"
+    container = "docker.io/insapathogenomics/reportree:v2.7.2"
 }
 
 params {

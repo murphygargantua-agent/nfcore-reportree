@@ -6,7 +6,7 @@
             "directory": "modules/nf-core/reportree",
             "homePage": "https://github.com/nf-core/modules/tree/master/modules/nf-core/reportree",
             "url": "https://raw.githubusercontent.com/nf-core/modules/master/modules/nf-core/reportree",
-            "version": "2.6.1",
+            "version": "2.7.2",
             "built": "2026-09-14T00:00:00Z"
         }
     }

@@ -6,9 +6,9 @@ nf-core module wrapping [ReporTree](https://github.com/insapathogenomics/ReporTr
 
 ReporTree is a flexible pipeline that facilitates the detection of genetic clusters and their linkage to epidemiological data. It obtains genetic clusters at any threshold level(s) of a tree, SNP or cg/wgMLST allele matrix, VCF files, sequence alignment, or distance matrix, and produces summary reports with statistics/trends for the derived genetic clusters.
 
-This repository contains the nf-core module for ReporTree v2.6.1, including:
+This repository contains the nf-core module for ReporTree v2.7.2, including:
 - Conda environment with all dependencies (biopython, cgmlst-dists, ete3, grapetree, numba, numpy, pandas, scikit-learn, snp-sites, treecluster, etc.)
-- Docker container (`docker.io/murphygargantua-agent/reportree:2.6.1`)
+- Docker container (`docker.io/insapathogenomics/reportree:v2.7.2`, official upstream image)
 - nf-core module process with proper input/output channels
 - nf-test test files
 - GitHub Actions workflow for automated testing

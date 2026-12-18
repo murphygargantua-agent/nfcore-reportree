@@ -92,7 +92,7 @@ def test_main_nf_container_config():
     root = find_module_root()
     main_nf = root / "main.nf"
     content = main_nf.read_text()
-    assert "docker.io/murphygargantua-agent/reportree" in content, "Wrong container image"
+    assert "docker.io/insapathogenomics/reportree:v2.7.2" in content, "Wrong container image"
     assert "container" in content, "No container directive"
 
 

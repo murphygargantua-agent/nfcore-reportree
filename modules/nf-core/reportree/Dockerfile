@@ -23,8 +23,8 @@ RUN conda install -n base -c conda-forge -c etetoolkit -c bioconda -c insapathog
     zip \
     --yes
 
-# Clone and install ReporTree v2.6.1
-RUN git clone -b v2.6.1 https://github.com/insapathogenomics/ReporTree /app/reporTree 2>/dev/null || \
+# Clone and install ReporTree v2.7.2
+RUN git clone -b v2.7.2 https://github.com/insapathogenomics/ReporTree /app/reporTree 2>/dev/null || \
     git clone https://github.com/insapathogenomics/ReporTree /app/reporTree && \
     chmod 755 /app/reporTree/reportree.py && \
     chmod 755 /app/reporTree/scripts/partitioning_grapetree.py && \
